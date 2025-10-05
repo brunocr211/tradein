@@ -1,4 +1,4 @@
-# Tesla-TradeIn-Inventory-Analytics
+# Análise Trade-IN 
 Este é um projeto pessoal no qual trabalhei para apresentar o âmbito do sistema de Trade-In
 
 1. Primeiro, extraí os dados de carros usados do inventário de carros usados da Tesla.
